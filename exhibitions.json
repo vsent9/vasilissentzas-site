@@ -1,20 +1,20 @@
 [
     {
-        "year": "2024",
-        "title": "Material Echoes",
-        "place": "Κρατική Πινακοθήκη",
-        "image": "material_echoes.jpg"
+        "year": "2018",
+        "title": "Minisize",
+        "place": "CASK Gallery",
+        
     },
     {
-        "year": "2023",
-        "title": "Lines of Tension",
+        "year": "2018",
+        "title": "Platforms Project",
         "place": "Art Studio 55",
         "image": "lines_tension.jpg"
     },
     {
-        "year": "2022",
-        "title": "Group Exhibition",
-        "place": "Municipal Gallery",
+        "year": "2019",
+        "title": "Group Exhibition_Αρχέτυπα",
+        "place": "Μουσείο Τεχνών Κοζάνης",
         "image": "group_show.jpg"
     }
 ]
