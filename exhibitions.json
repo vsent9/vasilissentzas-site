@@ -35,7 +35,7 @@
     {
         "year": "2020",
         "title": "Άνοιξη από τα Δημοτικά Τραγούδια",
-        "place": "Χώρος Τέχνης ΕΤCH INK _ Κέντρο Χαρακτικής Αθηνών- PANDOLFINI & ΣΙΑΤΕΡΛΗ ",
+        "place": "Χώρος Τέχνης ΕΤCH INK _ Κέντρο Χαρακτικής Αθηνών- PANDOLFINI & ΣΙΑΤΕΡΛΗ _ Aθήνα ",
         "image": "lines_tension.jpg"
     },
     {
@@ -47,7 +47,7 @@
     {
         "year": "2020",
         "title": "Snap",
-        "place": "Χώρος Τέχνης ΕΤCH INK _ Κέντρο Χαρακτικής Αθηνών- PANDOLFINI & ΣΙΑΤΕΡΛΗ ",
+        "place": "Χώρος Τέχνης ΕΤCH INK _ Κέντρο Χαρακτικής Αθηνών- PANDOLFINI & ΣΙΑΤΕΡΛΗ _ Αθήνα ",
         "image": "lines_tension.jpg"
     },
     {
@@ -65,13 +65,13 @@
     {
         "year": "2021",
         "title": "Επαναστατικά Παλίμψηστα",
-        "place": "Πολιτιστικό Κέντρο «Μελίνα» ",
+        "place": "Πολιτιστικό Κέντρο «Μελίνα» _ Αθήνα ",
         "image": "lines_tension.jpg"
     },
      {
         "year": "2021",
         "title": "1821, οπτική μιας Επανάστασης",
-        "place": "Πολεμικό Μουσείο ",
+        "place": "Πολεμικό Μουσείο _ Αθήνα ",
         "image": "lines_tension.jpg"
     },
     {
@@ -95,7 +95,7 @@
     {
         "year": "2022",
         "title": "etcing ή αλλιώς",
-        "place": "Χώρος Τέχνης ΕΤCH INK _ Κέντρο Χαρακτικής Αθηνών- PANDOLFINI & ΣΙΑΤΕΡΛΗ ",
+        "place": "Χώρος Τέχνης ΕΤCH INK _ Κέντρο Χαρακτικής Αθηνών- PANDOLFINI & ΣΙΑΤΕΡΛΗ _ Αθήνα ",
         "image": "lines_tension.jpg"
     },
     {
@@ -133,7 +133,13 @@
         "title": "Empty Shaping",
         "place": "Lola Nikolaou Art Gallery _ Thessaloniki ",
         "image": "lines_tension.jpg"
+    },
+    {
+        "year": "2023",
+        "title": "Larissa Biennale",
+        "place": "Δημοτική Πινακοθήκη Λάρισας – Μουσείο Γ. Ι. Κατσίγρα ",
+        "image": "lines_tension.jpg"
     }
     
-    
+        
 ]
